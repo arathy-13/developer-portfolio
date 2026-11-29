@@ -275,7 +275,8 @@ function App() {
         <section className="hero">
           <div className="hero-content">
             <p className="hero-label">
-              SOFTWARE ENGINEER / FULL-STACK DEVELOPER
+              FULL-STACK DEVELOPER | Building Scalable Web Applications &
+              Digital Experiences
             </p>
 
             <h1 className="hero-title">
@@ -349,34 +350,35 @@ function App() {
 
             <div className="about-description">
               <p className="about-intro">
-                I'm a Software Engineer and Full Stack Developer passionate
-                about building meaningful web applications, intelligent
-                solutions, and engaging digital experiences.
+                I'm a Full Stack Software Engineer with 4+ years of experience
+                in developing web applications, building interactive user
+                interfaces, and creating scalable backend solutions. I enjoy
+                transforming ideas into functional, user-friendly digital
+                experiences through clean code and thoughtful design.
               </p>
 
               <p>
-                My professional journey includes working on education technology
-                products, dashboards, analytics, and reporting solutions at
-                Bristlecone. I've worked with technologies including PHP,
-                JavaScript, Vue.js, SQL, MySQL, and PostgreSQL.
+                My technical expertise includes PHP, JavaScript, TypeScript,
+                React.js, Vue.js, Java, Spring Boot, and database technologies
+                such as PostgreSQL and MySQL. I have experience working across
+                the full development lifecycle, from frontend development and
+                REST API integration to database management, debugging, and
+                deployment.
               </p>
 
               <p>
-                I've contributed to application development at Achyut Inspire
-                Technology and Solutions (AITS), working with React, TypeScript,
-                PostgreSQL, and reporting technologies such as JasperReports.
-              </p>
-
-              <p>
-                I've also developed independent projects involving AI-powered
-                academic applications and browser-based augmented reality
-                navigation.
-              </p>
-
-              <p>
-                I enjoy exploring new technologies, solving challenging
-                problems, and transforming ideas into practical software
+                Throughout my professional journey, including my experience at
+                Bristlecone and independent full-stack development projects,
+                I've worked on education technology platforms, reporting
+                dashboards, AI-powered applications, and interactive web
                 solutions.
+              </p>
+
+              <p>
+                I'm passionate about exploring emerging technologies, solving
+                real-world problems, and continuously improving my development
+                skills. My goal is to build meaningful software that combines
+                performance, functionality, and great user experiences.
               </p>
             </div>
           </div>
