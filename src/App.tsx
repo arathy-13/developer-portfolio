@@ -543,7 +543,7 @@ function App() {
           </div>
 
           <div className="experience-timeline">
-            {/* AITS */}
+            {/* Freelancing */}
             <article className="experience-item">
               <div className="timeline-marker">
                 <span></span>
@@ -553,15 +553,15 @@ function App() {
                 <div className="experience-top">
                   <div>
                     <span className="experience-period">
-                      MAY 2026 — PRESENT
+                      AUGUST 2024 — PRESENT
                     </span>
 
-                    <h3>Full Stack Developer Intern</h3>
+                    <h3>Senior Full Stack Engineer</h3>
 
-                    <h4>Achyut Inspire Technology and Solutions (AITS)</h4>
+                    <h4>Freelancing</h4>
                   </div>
 
-                  <span className="experience-type">Internship</span>
+                  <span className="experience-type">Freelance</span>
                 </div>
 
                 <p className="experience-summary">
@@ -573,7 +573,7 @@ function App() {
                   <li>
                     Develop and maintain user-facing features using React.js,
                     TypeScript, JavaScript, and Tailwind CSS, integrated with
-                    PostgreSQL.
+                    PostgreSQL and Java spring-based backend services.
                   </li>
 
                   <li>
@@ -604,9 +604,10 @@ function App() {
                   <span>Tailwind CSS</span>
                   <span>PostgreSQL</span>
                   <span>JasperReports</span>
-                  <span>.NET</span>
-                  <span>C#</span>
+                  <span>Spring Boot</span>
                   <span>Java</span>
+                  <span>Docker</span>
+                  <span>Postman</span>
                   <span>GitHub</span>
                   <span>Jira</span>
                 </div>
