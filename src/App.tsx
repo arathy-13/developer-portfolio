@@ -563,39 +563,42 @@ function App() {
                     <h4>Freelancing</h4>
                   </div>
 
-                  <span className="experience-type">Freelance</span>
+                  <span className="experience-type">Full-Time Freelance</span>
                 </div>
 
                 <p className="experience-summary">
-                  Contributing to web application development, dashboards, data
-                  visualizations, and reporting workflows.
+                  Work independently on full-stack application development,
+                  taking ownership of frontend implementation, backend
+                  integration, database functionality, and application delivery
                 </p>
 
                 <ul className="experience-responsibilities">
                   <li>
-                    Develop and maintain user-facing features using React.js,
-                    TypeScript, JavaScript, and Tailwind CSS, integrated with
-                    PostgreSQL and Java spring-based backend services.
+                    Build responsive user interfaces and application features
+                    using React.js, TypeScript, JavaScript, and Tailwind CSS.
                   </li>
 
                   <li>
-                    Contribute to a browser-based JRXML Report Builder that
-                    generates report templates from user-defined configurations.
+                    Develop and integrate REST APIs and backend functionality,
+                    including Java Spring Boot services, request validation, and
+                    exception handling.
                   </li>
 
                   <li>
-                    Support real-time report preview and validation, including
-                    template structure, data types, and layout accuracy.
+                    Design and integrate data storage using PostgreSQL, MySQL,
+                    and Supabase; work with relational data models and
+                    application queries.
                   </li>
 
                   <li>
-                    Improve document workflows through DOCX post-processing and
-                    PDF-related utilities.
+                    Troubleshoot application defects, investigate API and
+                    integration issues, and improve validation, error handling,
+                    usability, and maintainability.
                   </li>
 
                   <li>
-                    Collaborate on feature development, testing, debugging, and
-                    project tracking.
+                    Manage source control and application deployment workflows
+                    using Git, GitHub, Vercel, and Render.
                   </li>
                 </ul>
 
@@ -608,6 +611,7 @@ function App() {
                   <span>JasperReports</span>
                   <span>Spring Boot</span>
                   <span>Java</span>
+                  <span>Python</span>
                   <span>Docker</span>
                   <span>Postman</span>
                   <span>GitHub</span>
